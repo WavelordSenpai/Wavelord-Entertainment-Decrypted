@@ -1,0 +1,23 @@
+{
+  "name": "Wavelord Entertainment Decrypted",
+  "short_name": "WL Decrypted",
+  "description": "Movies, anime and series decoded through symbolism, etymology, philology and geometria.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#0A0A0F",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
