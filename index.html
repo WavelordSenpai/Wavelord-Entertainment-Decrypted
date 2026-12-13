@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wavelord Entertainment Decrypted</title>
+<meta name="description" content="Movies, anime and series decoded through symbolism, etymology, philology and geometria.">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="appWrap">
+  <div class="top"><span>Wavelord • <b>Entertainment Decrypted</b></span><span id="mode">Guest</span></div>
+  <h1>Scene 1. <span>Decode.</span></h1>
+  <p class="sub">Symbolism, etymology, philology &amp; geometria across movies, anime and series.</p>
+  <input id="q" type="search" placeholder="Search a title...">
+  <div class="filters">
+    <button class="f on" data-filter="all">All</button>
+    <button class="f" data-filter="Core">Core</button>
+    <button class="f" data-filter="2025">2025</button>
+    <button class="f" data-filter="Anime">Anime</button>
+  </div>
+  <div id="grid"></div>
+  <footer>Wavelord Entertainment Decrypted • 98 Titles<br>
+    <button id="adminBtn" type="button">Admin</button>
+  </footer>
+</div>
+
+<div id="modal">
+  <div class="box">
+    <button class="btn ghost" id="backBtn" type="button">← Library</button>
+    <div class="badge" id="mBadge"></div>
+    <h2 id="mTitle"></h2>
+    <div id="adminBar">
+      <b>Admin Template</b>
+      <p>Paste cleaned Markdown, tap Populate. # = toggle, ## = sub-toggle.</p>
+      <textarea id="md" placeholder="# Theme&#10;...&#10;# Symbolism&#10;## Note 1&#10;..."></textarea>
+      <button class="btn" id="populateBtn" type="button">Populate from Markdown</button>
+      <button class="btn ghost" id="addToggleBtn" type="button">+ Toggle</button>
+      <button class="btn ghost" id="exportBtn" type="button">Copy as Markdown</button>
+    </div>
+    <div id="toggles"></div>
+    <button class="btn" id="likeBtn" type="button">♥ Like</button>
+    <button class="btn ghost" id="shareBtn" type="button">Share</button>
+    <textarea id="comment" placeholder="Your decode / comment..."></textarea>
+    <button class="btn" id="commentBtn" type="button">Post comment</button>
+    <div id="comments"></div>
+  </div>
+</div>
+
+<div id="menu">
+  <button id="menuReturn" type="button">Return to App</button>
+  <button id="menuAI" type="button">Talk to AI</button>
+  <button id="menuExit" type="button">Exit App</button>
+</div>
+
+<div id="buddy" aria-label="Wave Buddy clapperboard">
+  <div class="clap"></div>
+  <div class="board"><b>WAVELORD</b><br>Scene: <span id="scene">Library</span><br>Take: 1 • ACTION!</div>
+</div>
+
+<nav id="bottomNav">
+  <button class="on" data-nav="library" type="button">Library</button>
+  <button data-nav="toolkit" type="button">Toolkit</button>
+  <button data-nav="board" type="button">Board</button>
+  <button data-nav="profile" type="button">Profile</button>
+</nav>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
